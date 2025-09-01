@@ -1,0 +1,65 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d3cce3, #e9e4f0);
+    text-align: center;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+/* 3D Styled Card */
+.container {
+    background: linear-gradient(145deg, #ffffff, #e6e6e6);
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.15),
+                -5px -5px 20px rgba(255,255,255,0.7);
+    transition: all 0.3s ease-in-out;
+    transform: perspective(1000px) rotateX(2deg) rotateY(1deg);
+    max-width: 90%;
+    width: 400px;
+}
+
+.container:hover {
+    box-shadow: 15px 15px 40px rgba(0,0,0,0.2),
+                -10px -10px 25px rgba(255,255,255,0.8);
+    transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.03);
+}
+
+/* Input and Button */
+input[type="date"], button {
+    padding: 12px 20px;
+    margin-top: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1),
+                inset -2px -2px 5px rgba(255,255,255,0.7);
+    background-color: #f9f9f9;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #4b7bec;
+    color: white;
+    cursor: pointer;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2),
+                -2px -2px 5px rgba(255,255,255,0.5);
+}
+
+button:hover {
+    background-color: #3867d6;
+    transform: scale(1.05);
+}
+
+/* Responsive Media Query */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        width: 100%;
+        transform: none;
+    }
+}
